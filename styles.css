@@ -22,4 +22,32 @@ body{background:#fff;color:var(--ink)}.site-header{background:rgba(255,255,255,.
 .brand-name{display:block;line-height:1.15;min-width:105px}.brand-name small{display:block;margin-top:6px;line-height:1.2}
 
 /* Organizer portraits */
-.organizers-section .avatar{display:block;width:96px;height:96px;object-fit:cover;object-position:center;border-radius:16px;margin-bottom:22px}
+.organizers-section .avatar{display:block;width:144px;height:144px;object-fit:cover;object-position:center;border-radius:20px;margin-bottom:24px}
+
+/* Invited speaker and remaining announcement */
+.speaker-lineup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.speaker-lineup .person{min-width:0}.speaker-lineup .avatar{display:block;width:144px;height:144px;object-fit:cover;object-position:center;border-radius:20px;margin-bottom:24px}.speaker-tbd{color:var(--muted);font-size:16px;margin:24px 0 0}
+@media(max-width:760px){.speaker-lineup{grid-template-columns:1fr}}
+
+/* Consistent portrait cards and centered committee rows. */
+.speakers-section>.wrap,.organizers-section>.wrap{width:min(1320px,calc(100% - 48px))}
+.speaker-lineup{display:flex;justify-content:center;flex-wrap:wrap;gap:20px}
+.speaker-lineup .person,.organizer-row .person{box-sizing:border-box;width:300px;height:410px;min-height:410px;flex:0 0 300px;padding:30px}
+.organizers-grid{display:flex;flex-direction:column;gap:20px}
+.organizer-row{display:flex;justify-content:center;flex-wrap:wrap;gap:20px}
+.organizer-row .person{text-align:center}
+.organizer-row .avatar{margin-left:auto;margin-right:auto}
+.speaker-lineup .person p,.organizer-row .person p{color:#111;font-size:16px;font-weight:600;line-height:1.5;margin-top:12px}
+@media(max-width:348px){.speaker-lineup .person,.organizer-row .person{width:100%;flex-basis:100%;padding:24px}}
+/* Keep André’s head visible in the square portrait crop. */
+.speaker-lineup .avatar[src="assets/speakers/andre-freitas.jpg"]{object-position:center top}
+/* More prominent workshop branding. */
+.nav-inner{height:94px;gap:24px}
+.aaai-logo{width:156px;max-height:64px}
+.brand{gap:22px}
+.brand-name{font-size:26px;font-weight:800;letter-spacing:-.7px;min-width:125px}
+.brand-name small{font-size:12px;font-weight:700;letter-spacing:2px;color:var(--teal);margin-top:8px}
+.hero-conference{display:block;font-size:.62em;line-height:1.2;letter-spacing:-1.5px;margin-top:18px;color:var(--ink)}
+.section{scroll-margin-top:94px}
+@media(min-width:761px) and (max-width:1100px){.site-header nav{gap:10px}.site-header nav a{font-size:11px}.nav-inner{gap:16px}.brand{gap:16px}.aaai-logo{width:130px}.brand-name{font-size:23px;min-width:110px}}
+@media(max-width:760px){.nav-inner{height:86px;gap:16px}.aaai-logo{width:128px;max-height:56px}.brand{gap:18px}.brand-name{font-size:23px;min-width:110px}.brand-name small{font-size:11px}.section{scroll-margin-top:86px}}
+@media(max-width:380px){.aaai-logo{width:104px}.brand{gap:12px}.brand-name{font-size:21px;min-width:100px}.hero-conference{letter-spacing:-1px}}
