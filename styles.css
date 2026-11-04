@@ -53,3 +53,6 @@ body{background:#fff;color:var(--ink)}.site-header{background:rgba(255,255,255,.
 @media(max-width:380px){.aaai-logo{width:104px}.brand{gap:12px}.brand-name{font-size:21px;min-width:100px}.hero-conference{letter-spacing:-1px}}
 /* Borderless speaker and committee cards. */
 .speaker-lineup .person,.organizer-row .person{border:0}
+
+/* Highlight deadline update notices. */
+.submission-box .deadline-note{color:#b42318;font-weight:600}
